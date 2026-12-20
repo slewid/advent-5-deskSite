@@ -16,6 +16,7 @@ body {
     background: #58381d;
     z-index: 1;
     border-radius: 5%;
+    box-shadow: 0 10px 15px black;
 }
 
 .stage {
@@ -131,8 +132,8 @@ body {
 #photo-drawer {
     top: 50%;
     left: 8px;
-    width: 320px;
-    height: 300px;
+    width: 520px;
+    height: 500px;
     margin-top: -150px;
 }
 
@@ -197,4 +198,13 @@ body {
 .stage.open-map #map-drawer {
     transform: scale(1);
     transition: transform 0.6s 0.4s;
+}
+
+.polaroid {
+    padding: 20px 20px 80px 20px;
+    margin-left: 50px;
+    background-color: beige;
+    width: 300px;
+    box-shadow: 0 4px 10px #311f10;
+    rotate: -3deg;
 }
